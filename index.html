@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spitshine</title>
+  <meta name="description" content="Spitshine on the web at spitshine.dev.">
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.25rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      background: #f7f7f5;
+      color: #1c1c1c;
+    }
+    main { max-width: 36rem; width: 100%; text-align: center; }
+    h1 { font-size: clamp(2.25rem, 8vw, 3.5rem); margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+    p { font-size: 1.125rem; margin: 0 0 1.75rem; color: #444; }
+    a.button {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.5rem;
+      background: #1c1c1c;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a.button:focus-visible { outline: 3px solid #4a7cff; outline-offset: 3px; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #121212; color: #f2f2f2; }
+      p { color: #c8c8c8; }
+      a.button { background: #f2f2f2; color: #121212; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Spitshine</h1>
+    <p>Welcome to spitshine.dev.</p>
+    <a class="button" href="https://github.com/spit-shine">Spitshine on GitHub</a>
+  </main>
+</body>
+</html>
